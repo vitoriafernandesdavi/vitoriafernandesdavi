@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">👩🏻‍💻 Vitória Fernandes</h1>
 
-<!--
-**vitoriafernandesdavi/vitoriafernandesdavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudante de Engenharia de Software • 2027🎓 <br>
+  Focada em Desenvolvimento, Processos e Tecnologia
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💫 Sobre mim
+
+Estudante de Engenharia de Software com foco em desenvolvimento de sistemas, metodologias ágeis e melhoria contínua.  
+Em constante evolução técnica e profissional.
+
+---
+
+## 🚀 Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,sql,git,github" />
+</p>
+
+---
+
+
+
+## 🌎 Conecte-se comigo
+
+<p align="center">
+  <a href="https://linkedin.com/in/vitoria-f-8ab879229" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+</p>
+
+
+
